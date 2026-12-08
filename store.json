@@ -1,0 +1,18 @@
+{
+ "updated": "2026-12-08",
+ "note": "SwitOS 应用商店描述清单。放在仓库根目录 store.json（分支/标签 port 或 main 都行），前端会自动拉取；改标题、简介、分类只改这个文件，不用发版。",
+ "rules": [
+  {"match": "hongguo", "name": "红果短剧", "cat": "影音", "desc": "刷短剧的官方客户端，支持追剧与历史"},
+  {"match": "langzi.ports.uninstaller", "name": "浪子端口卸载器", "cat": "工具", "desc": "批量清理 ports 里装乱的端口应用"},
+  {"match": "phone.to.games", "name": "手机传游戏", "cat": "工具", "desc": "手机浏览器直接把 ROM 传到掌机"},
+  {"match": "pocketdrop", "name": "PocketDrop 快传", "cat": "工具", "desc": "手机与掌机局域网互传文件"},
+  {"match": "pocketreader", "name": "PocketReader", "cat": "阅读", "desc": "掌机上读 PDF / TXT / EPUB"},
+  {"match": "r36s-folia", "name": "Folia 音乐", "cat": "影音", "desc": "带封面歌词的歌单播放器"},
+  {"match": "super.file.manager", "name": "超级文件管理器", "cat": "工具", "desc": "双栏管理，复制移动解压全都有"},
+  {"match": "tv-v1", "name": "电视直播", "cat": "影音", "desc": "看电视直播频道，支持换源"},
+  {"match": "wiliwili", "name": "wiliwili", "cat": "影音", "desc": "第三方 B 站客户端，可看视频与直播"},
+  {"match": "ying.shi.zhongxin", "name": "影视中心", "cat": "影音", "desc": "影视聚合点播，自带资源站配置"},
+  {"match": "yoy.file.manager.pro", "name": "YOY 文件管理器 PRO", "cat": "工具", "desc": "带按键校准与显示诊断的文件管理"},
+  {"match": "zhang.ji.feng.mian.zhushou", "name": "掌机封面助手", "cat": "工具", "desc": "自动抓游戏封面和简介，补全游戏库"}
+ ]
+}
